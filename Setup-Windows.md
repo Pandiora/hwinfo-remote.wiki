@@ -41,7 +41,7 @@ To give more insight into how this applet works and to debug the Remote-Controls
 **Wake On Lan:**
 - wakeonlan 00:00:00:00:00:00
 - wol 00:00:00:00:00:00
-- `sudo etherwake -i `ip -4 route ls | grep default | grep -Po '(?<=dev )(\S+)'` 00:00:00:00:00:00`
+- ```sudo etherwake -i `ip -4 route ls | grep default | grep -Po '(?<=dev )(\S+)'` 00:00:00:00:00:00```
 
 **Reboot:**
 - `net rpc shutdown -r -t 0 -C 'Reboooot' -U <user>%<password> -I <remote-ip>`
