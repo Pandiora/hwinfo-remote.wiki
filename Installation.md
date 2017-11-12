@@ -1,0 +1,13 @@
+Currently I don't want to send this Applet to Cinnamon-Spices, since it is unfinished and unpolished, but you can install it easily on your system if you want to. For cinnamon all applets are stored at `~/.local/share/cinnamon/applets` and the folder `hwinfo-remote@pandiora/files/hwinfo-remote@pandiora/` have to be put there, if you want to add this applet to your system. Don't put the first folder `hwinfo-remote@pandiora` there and instead the underlying/second one.
+
+If you copied the files correctly, you can then right-click on your taskbar, click `Add Applet to taskbar` and then select and activate `Remote Temperature Monitor` from the list. The applet should get added to your taskbar and display `na°C` as temperatures. Now click settings (for this applet) and at least alter the `Host-URL`-Setting.
+
+Depending on which OS your Remote-Computer runs you also have to select the `Host OS`. Depending on your Host OS you have to follow the Instructions of Windows or Linux. Windows is more complex and needs additional software.
+
+# Windows
+
+IMPORTANT: After you've set up everything like described here, you've to restart your Host-Machine.
+
+# Linux
+
+Currently not working, since there is no functionality implemented, will be added later.
