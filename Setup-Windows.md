@@ -39,8 +39,8 @@ Additionally we have to change more settings to be able to shutdown and reboot t
 To give more insight into how this applet works and to debug the Remote-Controls, you can execute the correponding commands in your command-shell:
 
 **Wake On Lan:**
-- wakeonlan 00:00:00:00:00:00
-- wol 00:00:00:00:00:00
+- `wakeonlan 00:00:00:00:00:00`
+- `wol 00:00:00:00:00:00`
 - ```sudo etherwake -i `ip -4 route ls | grep default | grep -Po '(?<=dev )(\S+)'` 00:00:00:00:00:00```
 
 **Reboot:**
