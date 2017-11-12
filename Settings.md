@@ -15,8 +15,8 @@ This page lists all available settings and explains them.
 |`Color for CPU-Graph`|colorchooser|Defines the color of the cpu-graph of your applet-icon|
 |`Color for GPU-Graph`|colorchooser|Defines the color of the gpu-graph of your applet-icon|
 |`Color for Motherboard-Graph`|colorchooser|Defines the color of the motherboard/brd-graph of your applet-icon|
-|`Icon Padding Horizontal`|slider|Defines the horizontal (left|right) padding of your applet-icon|
-|`Icon Padding Vertical`|slider|Defines the vertical (top|bottom) padding of your applet-icon|
+|`Icon Padding Horizontal`|slider|Defines the horizontal (left or right) padding of your applet-icon|
+|`Icon Padding Vertical`|slider|Defines the vertical (top or bottom) padding of your applet-icon|
 |`Shortname for CPU`|entry|Defines the text which appears for the first (CPU)-Graph in your applet-icon (should be max 3 characters long)|
 |`CPU-Keyword (Windows)`|combobox|Selects the value by keyword from HWInfo-JSON-Output and is for Windows only|
 |`Shortname for GPU`|entry|Defines the text which appears for the first (CPU)-Graph in your applet-icon (should be max 3 characters long)|
