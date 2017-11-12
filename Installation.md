@@ -6,6 +6,18 @@ Depending on which OS your Remote-Computer runs you also have to select the `Hos
 
 # Windows
 
+For Windows we need additional Software to be able to read the temperatures of the Remote-PC. I decided to use HwInfo, since it is reliable. [Download](https://www.hwinfo.com/) But this isn't enough to read the temperatures, since we need some interface to work with and I decided to provide the data via Webserver in json-Format. There's an AddOn for HwInfo, which exactly does this job, called `RemoteSensor Monitor`, [Download](https://www.hwinfo.com/addons.php) it from HwInfo-AddOn-Page, create a folder (`C:\Remote\`) and put the AddOn in there.
+
+Now copy over the content of the folder of this repository under `hwinfo@pandiora\windows`.
+If you've done it right, your file-tree should look like this:
+
+`C:\`
+`└ Remote\`
+  `├ Remote Sensor Monitor\`
+  `| └ Remote Sensor Monitor.exe (and so on)`
+  `├ rms.vbs`
+
+
 IMPORTANT: After you've set up everything like described here, you've to restart your Host-Machine.
 
 # Linux
