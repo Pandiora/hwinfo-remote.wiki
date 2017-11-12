@@ -11,11 +11,12 @@ For Windows we need additional Software to be able to read the temperatures of t
 Now copy over the content of the folder of this repository under `hwinfo@pandiora\windows`.
 If you've done it right, your file-tree should look like this:
 
-`C:\`
-`└ Remote\`
-  `├ Remote Sensor Monitor\`
-  `| └ Remote Sensor Monitor.exe (and so on)`
-  `├ rms.vbs`
+
+C:\
+└ Remote\
+  ├ Remote Sensor Monitor\
+  | └ Remote Sensor Monitor.exe (and so on)
+  ├ rms.vbs
 
 
 IMPORTANT: After you've set up everything like described here, you've to restart your Host-Machine.
