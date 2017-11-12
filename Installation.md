@@ -15,8 +15,9 @@ If you've done it right, your file-tree should look like this:
 >C :\
 > └ Remote\
 >   ├ Remote Sensor Monitor\
->   | └ Remote Sensor Monitor.exe (and so on)
+>   | └ Remote Sensor Monitor.exe
 >   ├ rms.vbs
+>
 
 
 IMPORTANT: After you've set up everything like described here, you've to restart your Host-Machine.
