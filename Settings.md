@@ -1,8 +1,8 @@
 This page lists all available settings and explains them.
 
-| Parameter | Type | Description |
+| Parameter 	 	 	 	 	 | Type | Description |
 |:---------------------------------------------------|:-----------|:-------------|
-|`Host OS`	 	 	 	 	 	 	 |combobox|Here you can select the operating system of the remote-pc|
+|`Host OS` |combobox|Here you can select the operating system of the remote-pc|
 |`Submenu-Title`|entry|Will be used as title for the Submenu (Remote-Controls)|
 |`Host URL`|entry|Could be an IP (for Windows with Port 55555), so i.e. you can write `HOSTPC:55555` or `127.0.0.1`|
 |`Host User`|entry|Is the remote-user we use to login|
