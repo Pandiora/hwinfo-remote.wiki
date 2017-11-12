@@ -12,9 +12,9 @@ Now copy over the content of the folder of this repository under `hwinfo@pandior
 If you've done it right, your file-tree should look like this:
 
 
->C :\
-> └ Remote\
->   ├ Remote Sensor Monitor\
+>C:
+> └ Remote
+>   ├ Remote Sensor Monitor
 >   | └ Remote Sensor Monitor.exe
 >   ├ rms.vbs
 >
