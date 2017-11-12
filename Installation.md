@@ -2,4 +2,4 @@ Currently I don't want to send this Applet to Cinnamon-Spices, since it is unfin
 
 If you copied the files correctly, you can then right-click on your taskbar, click `Add Applet to taskbar` and then select and activate `Remote Temperature Monitor` from the list. The applet should get added to your taskbar and display `na°C` as temperatures. Now click settings (for this applet) and at least alter the `Host-URL`-Setting.
 
-Depending on which OS your Remote-Computer runs you also have to select the `Host OS`. Depending on your Host OS you have to follow the Instructions of [[Windows|Setup Windows]] or [[Linux|Setup Linux]]. Windows is more complex and needs additional software. Please refer to the correponding page, which you can find on the right side of this page.
+Depending on which OS your Remote-Computer runs you also have to select the `Host OS`. Depending on your Host OS you have to follow the Instructions of [[Windows|Setup Windows]] or [[Linux|Setup Linux]]. Windows is more complex to set up and needs additional software. Please refer to the correponding page, which you can find on the right side of this page.
