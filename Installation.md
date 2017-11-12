@@ -47,8 +47,10 @@ To give more insight into how this applet works and to debug the Remote-Controls
 - wakeonlan 00:00:00:00:00:00
 - wol 00:00:00:00:00:00
 - sudo etherwake -i `ip -4 route ls | grep default | grep -Po '(?<=dev )(\S+)'` 00:00:00:00:00:00
+
 **Reboot:**
 - sudo net rpc shutdown -r -t 0 -C 'Reboooot' -U <user>%<password> -I <remote-ip>
+
 **Reboot:**
 - sudo net rpc shutdown -f -t 0 -C 'Shutdown' -U <user>%<password> -I <remote-ip>
 
