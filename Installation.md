@@ -27,9 +27,10 @@ C:
 
 Now we just need to add this script to our Autostart, for this to be done open your search or start and copy over this path `%APPDATA%\Microsoft\Windows\Start Menu\Programs\Startup` hit enter and create a symlink to `rms.vbs` by right-clicking in the newly opened explorer-window, selecting `New` -> `Shortcut` -> 'Select' (rms.vbs) and click finish this step.
 
-Next we have to change some settings in HwInfo like in the following screenshot (make sure the Status is installed under `Driver Managmenet` in the HwInfo Settings):
+Next we have to change some settings in HwInfo like in the following screenshots (make sure the Status is installed under `Driver Managmenet` in the HwInfo Settings):
 
 ![](https://raw.githubusercontent.com/Pandiora/hwinfo-remote/master/hwinfo-remote%40pandiora/files/hwinfo-remote%40pandiora/screenshots/hwinfo-settings.png)
+![](https://raw.githubusercontent.com/Pandiora/hwinfo-remote/master/hwinfo-remote%40pandiora/files/hwinfo-remote%40pandiora/screenshots/hwinfo-sensor-settings.png)
 
 The previous steps should ensure everything starts automagically and the applet can read the sensor-data. Make sure you've set up the Host URL aka IP in the applet settings. If the Applet still fails to pull the sensor-data of your Host-PC, open your browser an navigate to `http://<remote-ip>:55555`. If there is no output probably either the port is blocked in your Windows-Firewall or in your Router. You can debug, by opening your task-manager (Host), stopping the Remote Sensor Monitor.exe and manually starting it. (navigate to your Remote-Folder we previously created -> Remote Sensor Monitor -> double-click `Remote Sensor Monitor.exe`) A console-Window should open, displaying more informations.
 
