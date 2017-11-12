@@ -41,13 +41,13 @@ To give more insight into how this applet works and to debug the Remote-Controls
 **Wake On Lan:**
 - wakeonlan 00:00:00:00:00:00
 - wol 00:00:00:00:00:00
-- sudo etherwake -i `ip -4 route ls | grep default | grep -Po '(?<=dev )(\S+)'` 00:00:00:00:00:00
+- `sudo etherwake -i `ip -4 route ls | grep default | grep -Po '(?<=dev )(\S+)'` 00:00:00:00:00:00`
 
 **Reboot:**
-- sudo net rpc shutdown -r -t 0 -C 'Reboooot' -U <user>%<password> -I <remote-ip>
+- `net rpc shutdown -r -t 0 -C 'Reboooot' -U <user>%<password> -I <remote-ip>`
 
 **Shutdown:**
-- sudo net rpc shutdown -f -t 0 -C 'Shutdown' -U <user>%<password> -I <remote-ip>
+- `net rpc shutdown -f -t 0 -C 'Shutdown' -U <user>%<password> -I <remote-ip>`
 
 Depending the loooong etherwake-command: I encountered a problem, when using etherwake on my notebook, which is connected via Wifi. etherwake tries to use `eth0`-Interface instead of my WLAN-Card. To avoid this behaviour we grep the current active Interface (hopefully there is only one) and tell etherwake to use it, to send the Magic Packet (WOL).
 
