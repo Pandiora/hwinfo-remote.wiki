@@ -29,7 +29,7 @@ Now we just need to add this script to our Autostart, for this to be done open y
 
 Next we have to change some settings in HwInfo like in the following screenshot (make sure the Status is installed under `Driver Managmenet` in the HwInfo Settings):
 
-Screenshot
+![](https://raw.githubusercontent.com/Pandiora/hwinfo-remote/master/hwinfo-remote%40pandiora/files/hwinfo-remote%40pandiora/screenshots/hwinfo-settings.png)
 
 The previous steps should ensure everything starts automagically and the applet can read the sensor-data. Make sure you've set up the Host URL aka IP in the applet settings. If the Applet still fails to pull the sensor-data of your Host-PC, open your browser an navigate to `http://<remote-ip>:55555`. If there is no output probably either the port is blocked in your Windows-Firewall or in your Router. You can debug, by opening your task-manager (Host), stopping the Remote Sensor Monitor.exe and manually starting it. (navigate to your Remote-Folder we previously created -> Remote Sensor Monitor -> double-click `Remote Sensor Monitor.exe`) A console-Window should open, displaying more informations.
 
@@ -51,7 +51,7 @@ To give more insight into how this applet works and to debug the Remote-Controls
 **Reboot:**
 - sudo net rpc shutdown -r -t 0 -C 'Reboooot' -U <user>%<password> -I <remote-ip>
 
-**Reboot:**
+**Shutdown:**
 - sudo net rpc shutdown -f -t 0 -C 'Shutdown' -U <user>%<password> -I <remote-ip>
 
 Depending the loooong etherwake-command: I encountered a problem, when using etherwake on my notebook, which is connected via Wifi. etherwake tries to use `eth0`-Interface instead of my WLAN-Card. To avoid this behaviour we grep the current active Interface (hopefully there is only one) and tell etherwake to use it, to send the Magic Packet (WOL).
