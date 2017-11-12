@@ -1,6 +1,6 @@
 This page lists all available settings and explains them.
 
-| Parameter 	 	 	 	 	 | Type | Description |
+| Parameter                  | Type | Description |
 |:---------------------------------------------------|:-----------|:-------------|
 |`Host OS` |combobox|Here you can select the operating system of the remote-pc|
 |`Submenu-Title`|entry|Will be used as title for the Submenu (Remote-Controls)|
